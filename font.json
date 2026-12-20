@@ -1,0 +1,16 @@
+{
+  "spec": 1,
+  "name": "My Custom Font",
+  "main": {
+    "ggsans-Normal": "https://github.com/kryptix700-cmyk/iceiiysss/raw/refs/heads/main/YujiSyuku-Regular-subset.ttf",
+    "ggsans-NormalItalic": "https://github.com/kryptix700-cmyk/iceiiysss/raw/refs/heads/main/YujiSyuku-Regular-subset.ttf",
+    "ggsans-Medium": "https://github.com/kryptix700-cmyk/iceiiysss/raw/refs/heads/main/YujiSyuku-Regular-subset.ttf",
+    "ggsans-MediumItalic": "https://github.com/kryptix700-cmyk/iceiiysss/raw/refs/heads/main/YujiSyuku-Regular-subset.ttf",
+    "ggsans-Semibold": "https://github.com/kryptix700-cmyk/iceiiysss/raw/refs/heads/main/YujiSyuku-Regular-subset.ttf",
+    "ggsans-SemiboldItalic": "https://github.com/kryptix700-cmyk/iceiiysss/raw/refs/heads/main/YujiSyuku-Regular-subset.ttf",
+    "ggsans-Bold": "https://github.com/kryptix700-cmyk/iceiiysss/raw/refs/heads/main/YujiSyuku-Regular-subset.ttf",
+    "ggsans-BoldItalic": "https://github.com/kryptix700-cmyk/iceiiysss/raw/refs/heads/main/YujiSyuku-Regular-subset.ttf",
+    "ggsans-ExtraBold": "https://github.com/kryptix700-cmyk/iceiiysss/raw/refs/heads/main/YujiSyuku-Regular-subset.ttf",
+    "ggsans-ExtraBoldItalic": "https://github.com/kryptix700-cmyk/iceiiysss/raw/refs/heads/main/YujiSyuku-Regular-subset.ttf"
+  }
+}
